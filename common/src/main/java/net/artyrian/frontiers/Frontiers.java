@@ -7,7 +7,6 @@ import net.artyrian.frontiers.reg.property.*;
 import net.artyrian.frontiers.reg.sound.FRSounds;
 import net.artyrian.frontiers.reg.world.FRStructures;
 import net.artyrian.frontiers.systems.FrontiersEventSystem;
-import net.artyrian.frontiers.systems.FrontiersRandomTextList;
 import net.minecraft.resources.ResourceLocation;
 import net.vertisoft.vectorlib.VectorLib;
 import org.slf4j.Logger;
@@ -20,8 +19,8 @@ public class Frontiers
     public static FrontiersConfig CONFIG = new FrontiersConfig();
     public static FrontiersEventSystem EVENTS;
 
-    public static final FrontiersRandomTextList DEATH_MSG = new FrontiersRandomTextList("death messages");
-    public static final FrontiersRandomTextList HARDCORE_MSG = new FrontiersRandomTextList("hardcore death messages");
+    //public static final FrontiersRandomTextList DEATH_MSG = new FrontiersRandomTextList("death messages");
+    //public static final FrontiersRandomTextList HARDCORE_MSG = new FrontiersRandomTextList("hardcore death messages");
 
     public static final boolean DOING_DATAGEN = VectorLib.PLATFORM.isDatagen();
 

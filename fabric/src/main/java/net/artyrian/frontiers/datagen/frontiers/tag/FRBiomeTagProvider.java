@@ -22,12 +22,12 @@ public class FRBiomeTagProvider extends FabricTagProvider<Biome>
 
     private void modBiomeTag()
     {
-        this.getOrCreateTagBuilder(FRTags.Biomes.WHITE_TOWER_HAS_STRUCTURE)
-                .add(Biomes.SNOWY_SLOPES)
-                .add(Biomes.JAGGED_PEAKS)
-                .add(Biomes.FROZEN_PEAKS)
-                .add(Biomes.WINDSWEPT_HILLS)
-        ;
+        //this.getOrCreateTagBuilder(FRTags.Biomes.WHITE_TOWER_HAS_STRUCTURE)
+        //        .add(Biomes.SNOWY_SLOPES)
+        //        .add(Biomes.JAGGED_PEAKS)
+        //        .add(Biomes.FROZEN_PEAKS)
+        //        .add(Biomes.WINDSWEPT_HILLS)
+        //;
         this.getOrCreateTagBuilder(FRTags.Biomes.BOTTLED_MESSAGE_COMPATIBLE)
                 .addOptionalTag(BiomeTags.IS_OCEAN)
                 .addOptionalTag(BiomeTags.IS_BEACH)

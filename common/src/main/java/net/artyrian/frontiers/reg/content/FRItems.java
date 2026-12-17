@@ -48,13 +48,13 @@ public class FRItems
     public static final Supplier<Item> BRIMTAN_CLUSTER = registerItem("brimtan_cluster", () -> new Item(new Item.Properties().fireResistant()));
     public static final Supplier<Item> BRIMTAN_INGOT = registerItem("brimtan_ingot", () -> new Item(new Item.Properties().fireResistant()));
     public static final Supplier<Item> BRIMTAN_NUGGET = registerItem("brimtan_nugget", () -> new Item(new Item.Properties().fireResistant()));
-    public static final Supplier<Item> VOID_DIAMOND = registerItem("void_diamond", () -> new Item(new Item.Properties()));
+    public static final Supplier<Item> VOID_DIAMOND = registerItem("void_diamond", () -> new Item(new Item.Properties()), false);
     public static final Supplier<Item> BLACK_EMERALD = registerItem("black_emerald", () -> new Item(new Item.Properties().rarity(Rarity.RARE)));
     public static final Supplier<Item> OBSIDIAN_CASING = registerItem("obsidian_casing", () -> new Item(new Item.Properties().fireResistant()));
     public static final Supplier<Item> CURSED_TABLET = registerItem("cursed_tablet", () -> new Item(new Item.Properties().rarity(Rarity.UNCOMMON)));
     public static final Supplier<Item> HEART_OF_THE_WARDEN = registerItem("heart_of_the_warden", () -> new Item(new Item.Properties().rarity(Rarity.EPIC).stacksTo(16).component(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, true)));
     public static final Supplier<Item> SHULKER_RESIDUE = registerItem("shulker_residue", () -> new Item(new Item.Properties()));
-    public static final Supplier<Item> WITHERED_ESSENCE = registerItem("withered_essence", () -> new Item(new Item.Properties()));
+    public static final Supplier<Item> WITHERED_ESSENCE = registerItem("withered_essence", () -> new Item(new Item.Properties()), false);
     public static final Supplier<Item> ANCIENT_ROSE_SEED = registerItem("ancient_rose_seed", () -> new ItemNameBlockItem(FRBlocks.ANCIENT_ROSE_CROP.get(), new Item.Properties()));
     public static final Supplier<Item> WARPED_WART = registerItem("warped_wart", () -> new ItemNameBlockItem(FRBlocks.WARPED_WART.get(), new Item.Properties()));
     public static final Supplier<Item> ONYX_BONE = registerItem("onyx_bone", () -> new Item(new Item.Properties()));
@@ -72,8 +72,8 @@ public class FRItems
     public static final Supplier<Item> UNFINISHED_CORE = registerItem("unfinished_core", () -> new Item(new Item.Properties().rarity(Rarity.UNCOMMON)));
     public static final Supplier<Item> REACTIVE_CORE = registerItem("reactive_core", () -> new Item(new Item.Properties().rarity(Rarity.RARE).component(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, true)));
     public static final Supplier<Item> PITCH_INGOT = registerItem("pitch_ingot", () -> new Item(new Item.Properties()));
-    public static final Supplier<Item> TOWER_KEY_FRAGMENT = registerItem("tower_key_fragment", () -> new DiscFragmentItem(new Item.Properties()));
-    public static final Supplier<Item> TOWER_KEY = registerItem("tower_key", () -> new Item(new Item.Properties()));
+    public static final Supplier<Item> TOWER_KEY_FRAGMENT = registerItem("tower_key_fragment", () -> new DiscFragmentItem(new Item.Properties()), false);
+    public static final Supplier<Item> TOWER_KEY = registerItem("tower_key", () -> new Item(new Item.Properties()), false);
     public static final Supplier<Item> PALE_PRISMARINE_SHARD = registerItem("pale_prismarine_shard", () -> new Item(new Item.Properties()));
     public static final Supplier<Item> ELDER_GUARDIAN_SPINE = registerItem("elder_guardian_spine", () -> new Item(new Item.Properties()));
     public static final Supplier<Item> EXPERIWINKLE_BULB = registerItem("experiwinkle_bulb", () -> new ItemNameBlockItem(FRBlocks.EXPERIWINKLE_CROP.get(), new Item.Properties()));
@@ -394,7 +394,7 @@ public class FRItems
 
     // Tomes
     public static final Supplier<Item> TOME_OF_FANGS = registerItem("tome_of_fangs", () -> new EvokerTomeItem(12, new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON)));
-    public static final Supplier<Item> THUNDERVAST_TOME = registerItem("thundervast_tome", () -> new TomeItem(12, new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON)));
+    public static final Supplier<Item> THUNDERVAST_TOME = registerItem("thundervast_tome", () -> new TomeItem(12, new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON)), false);
 
     // Music Discs
     public static final Supplier<Item> MUSIC_DISC_DIAPHRAGM = registerItem("music_disc_diaphragm", () -> new Item(new Item.Properties().jukeboxPlayable(FRSounds.DISC_DIAPHRAGM_KEY).stacksTo(1).rarity(Rarity.RARE)));

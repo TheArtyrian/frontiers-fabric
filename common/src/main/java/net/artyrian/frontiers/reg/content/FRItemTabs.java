@@ -298,9 +298,10 @@ public class FRItemTabs
 
         INGREDIENTS.addBefore(Items.DRAGON_BREATH, FRItems.LIGHTNING_IN_A_BOTTLE.get());
 
-        INGREDIENTS.addAfter(Items.OMINOUS_TRIAL_KEY, FRItems.TOWER_KEY.get());
-        INGREDIENTS.addAfter(FRItems.TOWER_KEY.get(), FRItems.TOWER_KEY_FRAGMENT.get());
-        INGREDIENTS.addAfter(FRItems.TOWER_KEY_FRAGMENT.get(), FRItems.UNFINISHED_CORE.get());
+        //INGREDIENTS.addAfter(Items.OMINOUS_TRIAL_KEY, FRItems.TOWER_KEY.get());
+        //INGREDIENTS.addAfter(FRItems.TOWER_KEY.get(), FRItems.TOWER_KEY_FRAGMENT.get());
+        //INGREDIENTS.addAfter(FRItems.TOWER_KEY_FRAGMENT.get(), FRItems.UNFINISHED_CORE.get());
+        INGREDIENTS.addAfter(Items.OMINOUS_TRIAL_KEY, FRItems.UNFINISHED_CORE.get());
         INGREDIENTS.addAfter(FRItems.UNFINISHED_CORE.get(), FRItems.REACTIVE_CORE.get());
         INGREDIENTS.addAfter(FRItems.REACTIVE_CORE.get(), FRItems.DEPTHS_CORE_PLATE.get());
         INGREDIENTS.addAfter(FRItems.DEPTHS_CORE_PLATE.get(), FRItems.FRONTAL_CORE_PLATE.get());
@@ -640,9 +641,9 @@ public class FRItemTabs
 
         FUNCTIONAL.addAfter(Blocks.PINK_BED, FRItems.PHANTOM_STITCH_BED.get());
 
-        FUNCTIONAL.addAfter(Blocks.VAULT, FRBlocks.TOWER_WATCHER.get());
-        FUNCTIONAL.addAfter(FRBlocks.TOWER_WATCHER.get(), FRBlocks.TOWER_HEART.get());
-        FUNCTIONAL.addAfter(FRBlocks.TOWER_HEART.get(), FRBlocks.TOWER_TREASURE_VAULT.get());
+        //FUNCTIONAL.addAfter(Blocks.VAULT, FRBlocks.TOWER_WATCHER.get());
+        //FUNCTIONAL.addAfter(FRBlocks.TOWER_WATCHER.get(), FRBlocks.TOWER_HEART.get());
+        //FUNCTIONAL.addAfter(FRBlocks.TOWER_HEART.get(), FRBlocks.TOWER_TREASURE_VAULT.get());
     }
 
     // Vanilla tab - Redstone Blocks.
@@ -670,7 +671,7 @@ public class FRItemTabs
     // Vanilla tab - Spawn Eggs.
     public static void tabSpawnEggs()
     {
-        SPAWN_EGGS.addAfter(Items.TRIAL_SPAWNER, FRBlocks.TOWER_SPAWNER.get());
+        //SPAWN_EGGS.addAfter(Items.TRIAL_SPAWNER, FRBlocks.TOWER_SPAWNER.get());
 
         SPAWN_EGGS.addAfter(Items.COW_SPAWN_EGG, FRItems.CRAWLER_SPAWN_EGG.get());
 
