@@ -1,7 +1,6 @@
 package net.artyrian.frontiers.reg.world;
 
 import net.artyrian.frontiers.Frontiers;
-import net.artyrian.frontiers.definition.world.structure.white_tower.WhiteTowerGenerator;
 import net.minecraft.world.level.levelgen.structure.pieces.StructurePieceType;
 import net.vertisoft.vectorlib.VectorLib;
 
@@ -10,9 +9,9 @@ import java.util.function.Supplier;
 
 public class FRStructurePieceTypes
 {
-    public static final Supplier<StructurePieceType> WHITE_TOWER_ENTRY = registerType("FNT_WTEntry", () -> WhiteTowerGenerator.Entry::new);
-    public static final Supplier<StructurePieceType> WHITE_TOWER_PIECE = registerType("FNT_WTPiece", () -> WhiteTowerGenerator.Piece::new);
-    public static final Supplier<StructurePieceType> WHITE_TOWER_BOTTOM = registerType("FNT_WTBottom", () -> WhiteTowerGenerator.Bottom::new);
+    //public static final Supplier<StructurePieceType> WHITE_TOWER_ENTRY = registerType("FNT_WTEntry", () -> WhiteTowerGenerator.Entry::new);
+    //public static final Supplier<StructurePieceType> WHITE_TOWER_PIECE = registerType("FNT_WTPiece", () -> WhiteTowerGenerator.Piece::new);
+    //public static final Supplier<StructurePieceType> WHITE_TOWER_BOTTOM = registerType("FNT_WTBottom", () -> WhiteTowerGenerator.Bottom::new);
 
     private static <T extends StructurePieceType> Supplier<T> register(String id, Supplier<T> type)
     {

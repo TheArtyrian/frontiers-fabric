@@ -9,10 +9,6 @@ public class FrontiersEventSystem
     public final boolean IS_CHRISTMAS;
     public final boolean IS_APRIL_FOOLS;
     public final boolean IS_HALLOWEEN;
-    public final boolean IS_XENS_BDAY;
-    public final boolean IS_WES_BDAY;
-    public final boolean IS_HECCO_BDAY;
-    public final boolean IS_THE_WORST_DAY_EVER;
 
     public FrontiersEventSystem()
     {
@@ -23,11 +19,6 @@ public class FrontiersEventSystem
         this.IS_CHRISTMAS = this.is_christmas(day, month);
         this.IS_HALLOWEEN = this.is_halloween(day, month);
         this.IS_APRIL_FOOLS = this.is_aprilFools(day, month);
-
-        this.IS_XENS_BDAY = (day == 22 && month == Month.SEPTEMBER);
-        this.IS_WES_BDAY = (day == 15 && month == Month.NOVEMBER);
-        this.IS_HECCO_BDAY = (day == 1 && month == Month.OCTOBER);
-        this.IS_THE_WORST_DAY_EVER = (day == 30 && month == Month.AUGUST);
     }
 
     private boolean is_christmas(int day, Month month) { return month == Month.DECEMBER && day >= 13 && day <= 25; }

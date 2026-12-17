@@ -1,43 +1,22 @@
 package net.artyrian.frontiers.datagen.frontiers;
 
 import net.artyrian.frontiers.Frontiers;
-import net.artyrian.frontiers.definition.advancement.criterion.*;
+import net.artyrian.frontiers.definition.advancement.criterion.BeaconBrimtanCriterion;
+import net.artyrian.frontiers.definition.advancement.criterion.BrewedItemCriterion;
+import net.artyrian.frontiers.definition.advancement.criterion.CurseAltarCriterion;
+import net.artyrian.frontiers.definition.advancement.criterion.EntityKilledNearbyCriterion;
 import net.artyrian.frontiers.reg.content.FRBlocks;
 import net.artyrian.frontiers.reg.content.FREntity;
 import net.artyrian.frontiers.reg.content.FRItems;
-import net.artyrian.frontiers.reg.world.FRStructures;
 import net.artyrian.frontiers.reg.misc.FRAdvancementFrames;
 import net.artyrian.frontiers.reg.misc.FRCriteria;
 import net.artyrian.frontiers.reg.world.FRDimension;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricAdvancementProvider;
-import net.minecraft.advancements.Advancement;
-import net.minecraft.advancements.AdvancementHolder;
-import net.minecraft.advancements.AdvancementRequirements;
-import net.minecraft.advancements.AdvancementRewards;
-import net.minecraft.advancements.AdvancementType;
-import net.minecraft.advancements.Criterion;
-import net.minecraft.advancements.critereon.BlockPredicate;
-import net.minecraft.advancements.critereon.ChangeDimensionTrigger;
-import net.minecraft.advancements.critereon.ConsumeItemTrigger;
-import net.minecraft.advancements.critereon.DamagePredicate;
-import net.minecraft.advancements.critereon.DamageSourcePredicate;
-import net.minecraft.advancements.critereon.EntityFlagsPredicate;
-import net.minecraft.advancements.critereon.EntityPredicate;
-import net.minecraft.advancements.critereon.FishingRodHookedTrigger;
-import net.minecraft.advancements.critereon.InventoryChangeTrigger;
-import net.minecraft.advancements.critereon.ItemPredicate;
-import net.minecraft.advancements.critereon.ItemUsedOnLocationTrigger;
-import net.minecraft.advancements.critereon.KilledTrigger;
-import net.minecraft.advancements.critereon.LocationPredicate;
-import net.minecraft.advancements.critereon.PlayerHurtEntityTrigger;
-import net.minecraft.advancements.critereon.PlayerInteractTrigger;
-import net.minecraft.advancements.critereon.PlayerTrigger;
-import net.minecraft.advancements.critereon.SummonedEntityTrigger;
-import net.minecraft.advancements.critereon.TagPredicate;
+import net.minecraft.advancements.*;
+import net.minecraft.advancements.critereon.*;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.DamageTypeTags;
@@ -293,39 +272,39 @@ public class FRAdvancementProvider extends FabricAdvancementProvider
                 .addCriterion("uncurse_crystal", CurseAltarCriterion.Conditions.of(Items.END_CRYSTAL))
                 .save(consumer, Frontiers.MOD_ID + ":frontiers/purify_crystal");
 
-        AdvancementHolder frontiers_enter_tower = Advancement.Builder.advancement()
-                .display(
-                        FRBlocks.TOWER_BRICKS.get(),
-                        Component.translatable("advancements.frontiers.enter_tower.title"),
-                        Component.translatable("advancements.frontiers.enter_tower.description"),
-                        BG,
-                        AdvancementType.TASK,
-                        true,
-                        true,
-                        false
-                )
-                .parent(frontiers_root)
-                .addCriterion("entered_tower", PlayerTrigger.TriggerInstance.located(
-                        LocationPredicate.Builder.inStructure(registryLookup
-                                        .lookupOrThrow(Registries.STRUCTURE)
-                                        .getOrThrow(FRStructures.WHITE_TOWER))
-                ))
-                .save(consumer, Frontiers.MOD_ID + ":frontiers/enter_tower");
+        //AdvancementHolder frontiers_enter_tower = Advancement.Builder.advancement()
+        //        .display(
+        //                FRBlocks.TOWER_BRICKS.get(),
+        //                Component.translatable("advancements.frontiers.enter_tower.title"),
+        //                Component.translatable("advancements.frontiers.enter_tower.description"),
+        //                BG,
+        //                AdvancementType.TASK,
+        //                true,
+        //                true,
+        //                false
+        //        )
+        //        .parent(frontiers_root)
+        //        .addCriterion("entered_tower", PlayerTrigger.TriggerInstance.located(
+        //                LocationPredicate.Builder.inStructure(registryLookup
+        //                                .lookupOrThrow(Registries.STRUCTURE)
+        //                                .getOrThrow(FRStructures.WHITE_TOWER))
+        //        ))
+        //        .save(consumer, Frontiers.MOD_ID + ":frontiers/enter_tower");
 
-        AdvancementHolder frontiers_enrage_spawner = Advancement.Builder.advancement()
-                .display(
-                        FRBlocks.TOWER_SPAWNER.get(),
-                        Component.translatable("advancements.frontiers.enrage_tower_spawner.title"),
-                        Component.translatable("advancements.frontiers.enrage_tower_spawner.description"),
-                        BG,
-                        AdvancementType.GOAL,
-                        true,
-                        true,
-                        true
-                )
-                .parent(frontiers_enter_tower)
-                .addCriterion("enrage_spawner", EnrageTowerSpawnerCriterion.Conditions.any())
-                .save(consumer, Frontiers.MOD_ID + ":frontiers/enrage_tower_spawner");
+        //AdvancementHolder frontiers_enrage_spawner = Advancement.Builder.advancement()
+        //        .display(
+        //                FRBlocks.TOWER_SPAWNER.get(),
+        //                Component.translatable("advancements.frontiers.enrage_tower_spawner.title"),
+        //                Component.translatable("advancements.frontiers.enrage_tower_spawner.description"),
+        //                BG,
+        //                AdvancementType.GOAL,
+        //                true,
+        //                true,
+        //                true
+        //        )
+        //        .parent(frontiers_enter_tower)
+        //        .addCriterion("enrage_spawner", EnrageTowerSpawnerCriterion.Conditions.any())
+        //        .save(consumer, Frontiers.MOD_ID + ":frontiers/enrage_tower_spawner");
     }
 
     // Mod advancements - Husbandry.

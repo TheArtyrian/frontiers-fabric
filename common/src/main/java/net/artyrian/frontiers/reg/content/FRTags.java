@@ -147,7 +147,7 @@ public class FRTags
 
     public static class Structures
     {
-        public static final TagKey<Structure> ON_WHITE_TOWER_MAPS = createTag("on_white_tower_maps");
+        //public static final TagKey<Structure> ON_WHITE_TOWER_MAPS = createTag("on_white_tower_maps");
 
         private static TagKey<Structure> createTag(String name)
         {

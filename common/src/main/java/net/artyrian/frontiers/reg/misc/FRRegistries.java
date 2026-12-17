@@ -163,14 +163,6 @@ public class FRRegistries
             // Customs
             VectorSplash.registerSpecial((random) -> new SplashRenderer("Pre-beta...?!"),
                     () -> Frontiers.EVENTS.IS_APRIL_FOOLS);
-            VectorSplash.registerSpecial((random) -> new SplashRenderer("Happy birthday, Artyrian!"),
-                    () -> Frontiers.EVENTS.IS_THE_WORST_DAY_EVER);
-            VectorSplash.registerSpecial((random) -> new SplashRenderer("Happy birthday, Xenona!"),
-                    () -> Frontiers.EVENTS.IS_XENS_BDAY);
-            VectorSplash.registerSpecial((random) -> new SplashRenderer("Happy birthday, Yurjezich!"),
-                    () -> Frontiers.EVENTS.IS_WES_BDAY);
-            VectorSplash.registerSpecial((random) -> new SplashRenderer("Happy birthday, Hecco!"),
-                    () -> Frontiers.EVENTS.IS_HECCO_BDAY);
             VectorSplash.registerSpecial((random) -> new SplashRenderer(HALLOWEEN_SPLASHES.get(random.nextInt(HALLOWEEN_SPLASHES.size()))),
                     () -> Frontiers.EVENTS.IS_HALLOWEEN);
         }

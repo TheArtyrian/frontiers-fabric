@@ -2,7 +2,6 @@ package net.artyrian.frontiers.reg.misc;
 
 import net.artyrian.frontiers.reg.content.FRBlocks;
 import net.artyrian.frontiers.reg.content.FRItems;
-import net.artyrian.frontiers.reg.content.FRTags;
 import net.minecraft.world.entity.npc.VillagerProfession;
 import net.minecraft.world.entity.npc.VillagerTrades;
 import net.minecraft.world.item.Items;
@@ -23,9 +22,9 @@ public class FRTrade
     /** im not calling this class cartographer xd */
     private static void mapper()
     {
-        add(VillagerProfession.CARTOGRAPHER, 3, ((entity, randomSource) ->
-                VectorTrade.explorerMap(entity, randomSource, 14, FRTags.Structures.ON_WHITE_TOWER_MAPS, "filled_map.frontiers.tower", FRRegistries.MapDecor.TOWER, 12, 10))
-        );
+        //add(VillagerProfession.CARTOGRAPHER, 3, ((entity, randomSource) ->
+        //        VectorTrade.explorerMap(entity, randomSource, 14, FRTags.Structures.ON_WHITE_TOWER_MAPS, "filled_map.frontiers.tower", FRRegistries.MapDecor.TOWER, 12, 10))
+        //);
     }
 
     private static void cleric()

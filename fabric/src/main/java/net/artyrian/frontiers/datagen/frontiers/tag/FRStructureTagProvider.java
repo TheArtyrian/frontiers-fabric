@@ -1,7 +1,5 @@
 package net.artyrian.frontiers.datagen.frontiers.tag;
 
-import net.artyrian.frontiers.reg.world.FRStructures;
-import net.artyrian.frontiers.reg.content.FRTags;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
 import net.minecraft.core.HolderLookup;
@@ -19,9 +17,9 @@ public class FRStructureTagProvider extends FabricTagProvider<Structure>
 
     private void modStructureTag()
     {
-        this.getOrCreateTagBuilder(FRTags.Structures.ON_WHITE_TOWER_MAPS)
-                .add(FRStructures.WHITE_TOWER)
-        ;
+        //this.getOrCreateTagBuilder(FRTags.Structures.ON_WHITE_TOWER_MAPS)
+        //        .add(FRStructures.WHITE_TOWER)
+        //;
     }
 
     private void vanillaStructureTag()

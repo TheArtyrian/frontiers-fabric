@@ -1,8 +1,6 @@
 package net.artyrian.frontiers.reg.world;
 
 import net.artyrian.frontiers.Frontiers;
-import net.artyrian.frontiers.definition.world.structure.white_tower.WhiteTowerStructure;
-import net.artyrian.frontiers.reg.content.FRTags;
 import net.minecraft.core.HolderGetter;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;
@@ -14,7 +12,7 @@ import net.minecraft.world.level.levelgen.structure.pools.StructureTemplatePool;
 
 public class FRStructures
 {
-    public static final ResourceKey<Structure> WHITE_TOWER = reg("white_tower");
+    //public static final ResourceKey<Structure> WHITE_TOWER = reg("white_tower");
 
     private static ResourceKey<Structure> reg(String id)
     {
@@ -33,8 +31,8 @@ public class FRStructures
         HolderGetter<Biome> biomePool = structureRegisterable.lookup(Registries.BIOME);
         HolderGetter<StructureTemplatePool> templatePool = structureRegisterable.lookup(Registries.TEMPLATE_POOL);
 
-        structureRegisterable.register(
-                WHITE_TOWER, new WhiteTowerStructure(new Structure.StructureSettings(biomePool.getOrThrow(FRTags.Biomes.WHITE_TOWER_HAS_STRUCTURE)))
-        );
+        //structureRegisterable.register(
+        //        WHITE_TOWER, new WhiteTowerStructure(new Structure.StructureSettings(biomePool.getOrThrow(FRTags.Biomes.WHITE_TOWER_HAS_STRUCTURE)))
+        //);
     }
 }

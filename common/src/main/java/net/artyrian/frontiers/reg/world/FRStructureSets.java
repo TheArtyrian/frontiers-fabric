@@ -8,12 +8,10 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.levelgen.structure.Structure;
 import net.minecraft.world.level.levelgen.structure.StructureSet;
-import net.minecraft.world.level.levelgen.structure.placement.RandomSpreadStructurePlacement;
-import net.minecraft.world.level.levelgen.structure.placement.RandomSpreadType;
 
 public class FRStructureSets
 {
-    public static final ResourceKey<StructureSet> WHITE_TOWERS = reg("white_towers");
+    //public static final ResourceKey<StructureSet> WHITE_TOWERS = reg("white_towers");
 
     private static ResourceKey<StructureSet> reg(String id)
     {
@@ -24,11 +22,11 @@ public class FRStructureSets
     {
         HolderGetter<Structure> structLookup = structureSetRegisterable.lookup(Registries.STRUCTURE);
 
-        structureSetRegisterable.register(
-                WHITE_TOWERS,
-                new StructureSet(structLookup.getOrThrow(FRStructures.WHITE_TOWER),
-                new RandomSpreadStructurePlacement(60, 15, RandomSpreadType.TRIANGULAR, 10489327))
-        );
+        //structureSetRegisterable.register(
+        //        WHITE_TOWERS,
+        //        new StructureSet(structLookup.getOrThrow(FRStructures.WHITE_TOWER),
+        //        new RandomSpreadStructurePlacement(60, 15, RandomSpreadType.TRIANGULAR, 10489327))
+        //);
     }
 
     public static void registerStrSet()
