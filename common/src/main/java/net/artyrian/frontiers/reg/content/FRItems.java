@@ -2,7 +2,6 @@ package net.artyrian.frontiers.reg.content;
 
 import net.artyrian.frontiers.Frontiers;
 import net.artyrian.frontiers.definition.data.nbt_sync.PlayerPersistentNBT;
-import net.artyrian.frontiers.definition.item.component.BottleContentComponent;
 import net.artyrian.frontiers.definition.item.custom.*;
 import net.artyrian.frontiers.definition.item.custom.armor.PlateArmorItem;
 import net.artyrian.frontiers.definition.item.custom.armor.SlimeArmorItem;
@@ -14,7 +13,6 @@ import net.artyrian.frontiers.definition.item.custom.tomes.TomeItem;
 import net.artyrian.frontiers.definition.item.custom.tool.*;
 import net.artyrian.frontiers.definition.util.SmithTemplate;
 import net.artyrian.frontiers.mixin_intf.BobberType;
-import net.artyrian.frontiers.reg.misc.FRDataComponents;
 import net.artyrian.frontiers.reg.misc.FRRegistries;
 import net.artyrian.frontiers.reg.property.FRArmorMaterials;
 import net.artyrian.frontiers.reg.property.FRFoodComponents;
@@ -96,10 +94,8 @@ public class FRItems
     public static final Supplier<Item> VOID_PEARL = registerItem("void_pearl", () -> new VoidPearlItem(new Item.Properties()));
     public static final Supplier<Item> CHEST_KEY = registerItem("chest_key", () -> new ChestKeyItem(new Item.Properties().stacksTo(1)));
     public static final Supplier<Item> TOTEM_OF_AVARICE = registerItem("totem_of_avarice", () -> new Item(new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON)));
-    public static final Supplier<Item> MESSAGE_IN_A_BOTTLE = registerItem("message_in_a_bottle", () -> new BottleMessageItem(new Item.Properties().stacksTo(1)));
     public static final Supplier<Item> MANA_BOTTLE = registerItem("mana_bottle", () -> new ManaBottleItem(new Item.Properties().rarity(Rarity.UNCOMMON).component(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, true)));
     public static final Supplier<Item> BAIT = registerItem("bait", () -> new BaitItem(new Item.Properties()), false);
-    public static final Supplier<Item> BOTTLED_MESSAGE = registerItem("bottled_message", () -> new BottleMessageItem(new Item.Properties().stacksTo(1).component(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, true).component(FRDataComponents.BOTTLE_CONTENT.get(), BottleContentComponent.DEFAULT)), false);
     public static final Supplier<Item> COBALT_FISHING_ROD = registerItem("cobalt_fishing_rod", () -> new CustomFishingRod(
             BobberType.COBALT,
             22,

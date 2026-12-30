@@ -430,8 +430,6 @@ public class FRModelProvider extends FabricModelProvider
         itemModelGenerator.generateFlatItem(FRItems.TRUFFLE_POTATO_PUFF.get(), ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(FRItems.ELDER_GUARDIAN_SPINE.get(), ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(FRItems.SNOW_MELT.get(), ModelTemplates.FLAT_ITEM);
-        itemModelGenerator.generateFlatItem(FRItems.MESSAGE_IN_A_BOTTLE.get(), ModelTemplates.FLAT_ITEM);
-        itemModelGenerator.generateFlatItem(FRItems.BOTTLED_MESSAGE.get(), ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(FRItems.SPAWNER_CHUNK.get(), ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(FRItems.GOLDEN_EGG.get(), ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(FRItems.SOUL.get(), ModelTemplates.FLAT_ITEM);

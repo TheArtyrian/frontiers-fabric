@@ -1,4 +1,4 @@
-// 1.21.1	2026-12-17T15:02:49.8050863	Frontiers/Recipes
+// 1.21.1	2026-12-29T21:55:52.1908406	Frontiers/Recipes
 4e0e6725cc49ef0ff25f9925a10b360c56c7a4bc data\frontiers\recipe\frostite_hoe.json
 86a67a615875733e34016391359acf08fa1fa9e4 data\frontiers\advancement\recipes\misc\sugar_cane_from_sugar_cane_block.json
 02db0ada98322d2029a2eb5a19d5f2b88aad8c4e data\frontiers\recipe\cobalt_chestplate.json
@@ -764,7 +764,6 @@ deecfc3fc4a39a6dd6ba5f3337d9fcf158b2d238 data\frontiers\advancement\recipes\buil
 1de9bce43e5e9d035fa8e25ca1ca6daf8acdc57b data\frontiers\recipe\gray_ball.json
 6922b17cbd34ecb89244bb6c793af5fae36ed1c6 data\frontiers\recipe\mossy_tower_brick_wall.json
 45d562133d15ef6847c0eeacc95ba988d82733e8 data\frontiers\advancement\recipes\misc\cursed_tablet.json
-0e025582d51561c5d164c43ba46c1b72b1700049 data\frontiers\recipe\message_in_a_bottle.json
 cf6c551f10d5a6fc742f96634adaf3544e2d5dc7 data\frontiers\recipe\brimtan_shell_pickaxe.json
 b29d435bf93c4bd9ef9a0f3dca68fc677038704c data\frontiers\advancement\recipes\misc\black_emerald_from_blasting_deepslate_black_emerald_ore.json
 fc7abde25bc0266c61c6f9e0bb43453ad3d6c81a data\frontiers\advancement\recipes\misc\cragulstane_brick_wall.json
@@ -846,7 +845,6 @@ f4f6711628ae1a1e9b4b04bdb97269bbeed5ceb6 data\frontiers\advancement\recipes\food
 fb0063fdd643c40bac6155012a7f504fe228fc2d data\frontiers\recipe\verdinite_hoe.json
 1540f99cc591155e3a68e2c68a16eeedee6ab8a7 data\frontiers\advancement\recipes\building_blocks\rotten_flesh_block_from_rotten_flesh.json
 276d28df1db99927222dcc25768f739417fbe0b2 data\frontiers\advancement\recipes\building_blocks\chiseled_red_nether_bricks.json
-5e6f826b107e7d472a021995dd7078472f12954b data\frontiers\advancement\recipes\tools\message_in_a_bottle.json
 4af175770a355a4738194bbae25f0a5a784e7ebf data\frontiers\recipe\vivulite_ingot_from_smelting_deepslate_vivulite_ore.json
 978ce1b6cbf1e90c5cc577e52ecb748020056c86 data\frontiers\recipe\white_jack_o_lantern.json
 73f6dc4c031bc06345e9b8bd7ccb2da2c811199c data\frontiers\advancement\recipes\building_blocks\hielostone_plate_stairs.json

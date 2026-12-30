@@ -368,25 +368,6 @@ public class FRAdvancementProvider extends FabricAdvancementProvider
                 .save(consumer, "minecraft"+ ":husbandry/feed_truffle_to_hoglin"
                 );
 
-        AdvancementHolder catch_bottled_message = Advancement.Builder.advancement()
-                .display(
-                        FRItems.BOTTLED_MESSAGE.get(),
-                        Component.translatable("advancements.husbandry.catch_bottled_message.title"),
-                        Component.translatable("advancements.husbandry.catch_bottled_message.description"),
-                        null,
-                        AdvancementType.TASK,
-                        true,
-                        true,
-                        true
-                )
-                .parent(vanillaDummy("husbandry/fishy_business"))
-                .addCriterion(
-                        "yes_this_is_a_the_police_reference",
-                        FishingRodHookedTrigger.TriggerInstance.fishedItem(Optional.empty(), Optional.empty(), Optional.of(ItemPredicate.Builder.item().of(FRItems.BOTTLED_MESSAGE.get()).build()))
-                )
-                .save(consumer, "minecraft"+ ":husbandry/catch_bottled_message"
-                );
-
         AdvancementHolder summon_pumpkin_golem = Advancement.Builder.advancement()
                 .parent(vanillaDummy("husbandry/plant_seed"))
                 .display(

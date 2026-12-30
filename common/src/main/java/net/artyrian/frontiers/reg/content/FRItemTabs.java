@@ -72,8 +72,6 @@ public class FRItemTabs
 
         TOOLS.addAfter(Items.FISHING_ROD, FRItems.COBALT_FISHING_ROD.get());
 
-        TOOLS.addAfter(Items.WRITABLE_BOOK, FRItems.MESSAGE_IN_A_BOTTLE.get());
-
         TOOLS.addAfter(Items.ENDER_PEARL, FRItems.VOID_PEARL.get());
 
         TOOLS.addAfter(Items.ELYTRA, FRItems.END_CRYSTAL_SHARD.get());

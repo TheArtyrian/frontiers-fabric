@@ -856,13 +856,6 @@ public class FRRecipeProvider extends FabricRecipeProvider
                 .requires(FRItems.FROST_BONE.get())
                 .unlockedBy(getHasName(FRItems.FROST_BONE.get()), has(FRItems.FROST_BONE.get()))
                 .save(exporter);
-        // Message in a Bottle
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.TOOLS, FRItems.MESSAGE_IN_A_BOTTLE.get())
-                .requires(Items.GLASS_BOTTLE)
-                .requires(Items.PAPER)
-                .requires(Items.INK_SAC)
-                .unlockedBy(getHasName(Items.GLASS_BOTTLE), has(Items.GLASS_BOTTLE))
-                .save(exporter);
 
         // Monster Bakery
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, FRBlocks.MONSTER_BAKERY.get())

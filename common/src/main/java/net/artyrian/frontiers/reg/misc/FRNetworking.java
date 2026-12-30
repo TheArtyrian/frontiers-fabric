@@ -2,14 +2,12 @@ package net.artyrian.frontiers.reg.misc;
 
 import net.artyrian.frontiers.Frontiers;
 import net.artyrian.frontiers.definition.data.nbt_sync.PlayerPersistentNBT;
-import net.artyrian.frontiers.definition.item.component.BottleContentComponent;
 import net.artyrian.frontiers.definition.networking.packet.client.ClientboundBossBarMusicPacket;
 import net.artyrian.frontiers.definition.networking.packet.client.ClientboundItemToBlockPacket;
 import net.artyrian.frontiers.definition.networking.packet.client.ClientboundManaOrbPacket;
 import net.artyrian.frontiers.definition.networking.packet.server.ServerboundCurseAltarPacket;
 import net.artyrian.frontiers.definition.networking.payload.*;
-import net.artyrian.frontiers.mixin_intf.*;
-import net.artyrian.frontiers.reg.content.FRItems;
+import net.artyrian.frontiers.mixin_intf.PlayerIntf;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.nbt.CompoundTag;
@@ -19,8 +17,6 @@ import net.minecraft.network.protocol.PacketType;
 import net.minecraft.network.protocol.game.ClientGamePacketListener;
 import net.minecraft.network.protocol.game.ServerGamePacketListener;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.server.network.Filterable;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 
@@ -37,8 +33,6 @@ public class FRNetworking
     public static final ResourceLocation PLAYER_AVARICE_PACKET = Frontiers.id("player_avarice_packet");
     public static final ResourceLocation CRAGS_MONSTER_KILL_PACKET = Frontiers.id("crags_monster_kill_packet");
     public static final ResourceLocation SYNC_PLAYER_BUFFS = Frontiers.id("sync_player_buffs_packet");
-    // Serverbound Payloads
-    public static final ResourceLocation MESSAGE_BOTTLE = Frontiers.id("message_bottle");
 
     // Clientbound Packets
     public static final PacketType<ClientboundItemToBlockPacket> PICKUP_TO_BLOCK = clientbound("clientbound_item_to_block");
@@ -52,16 +46,7 @@ public class FRNetworking
 
     public static class ToServer
     {
-        public static void bottleMessageWrite(BottleMessageWritePayload payload, ServerPlayer player)
-        {
-            int slot = payload.slot();
-            String text = payload.text();
 
-            ItemStack signed = new ItemStack(FRItems.BOTTLED_MESSAGE.get());
-            signed.set(FRDataComponents.BOTTLE_CONTENT.get(), new BottleContentComponent(Filterable.passThrough(text)));
-
-            player.getInventory().setItem(slot, signed);
-        }
     }
 
     public static class ToClient

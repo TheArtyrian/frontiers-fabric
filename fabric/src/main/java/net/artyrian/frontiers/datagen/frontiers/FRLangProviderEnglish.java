@@ -1360,14 +1360,6 @@ public class FRLangProviderEnglish extends VectorLangGen
                 "Will melt snow layers in a small radius. Any affected blocks won't be covered by snowfall again unless covered with a solid block.",
                 "Melts nearby snow when placed on a block; affected blocks can't be snowed on again unless covered"
         );
-        addItemWithDesc(builder, FRItems.MESSAGE_IN_A_BOTTLE.get(), "Message in a Bottle",
-                "Can hold a small amount of text.",
-                "Write some text on it, then throw it into an ocean or river"
-        );
-        addItemWithDesc(builder, FRItems.BOTTLED_MESSAGE.get(), "Bottled Message",
-                "A note from an anonymous source. Throwing it into open water in an Ocean biome will allow it to be fished up in any Ocean biome.",
-                "An anonymous note in a bottle...I wonder what it says?"
-        );
         addItemWithDesc(builder, FRItems.MANA_BOTTLE.get(), "Bottle o' Magicks",
                 "When thrown, it drops Mana Orbs which increase your mana meter when collected.",
                 "A glowing bottle that contains a small amount of mana"

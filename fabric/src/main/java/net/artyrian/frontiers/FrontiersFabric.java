@@ -8,7 +8,6 @@ import net.artyrian.frontiers.exclusive.poi.PoiFabric;
 import net.artyrian.frontiers.exclusive.world.FabricWorldGen;
 import net.artyrian.frontiers.reg.content.FRItemTabs;
 import net.artyrian.frontiers.reg.content.FRStatusEffects;
-import net.artyrian.frontiers.reg.misc.FRNetworking;
 import net.artyrian.frontiers.reg.misc.FRRegistries;
 import net.artyrian.frontiers.reg.property.FRDispenserActions;
 import net.fabricmc.api.ModInitializer;
@@ -16,7 +15,6 @@ import net.fabricmc.fabric.api.entity.event.v1.EntityElytraEvents;
 import net.fabricmc.fabric.api.event.player.PlayerBlockBreakEvents;
 import net.fabricmc.fabric.api.event.player.UseBlockCallback;
 import net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry;
-import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
 
 public class FrontiersFabric implements ModInitializer
 {
@@ -73,15 +71,10 @@ public class FrontiersFabric implements ModInitializer
         PayloadTypeRegistry.playS2C().register(SanitySyncPayload.ID, SanitySyncPayload.CODEC);
         PayloadTypeRegistry.playS2C().register(ManaSyncPayload.ID, ManaSyncPayload.CODEC);
         PayloadTypeRegistry.playS2C().register(ChanceFoodItemPayload.ID, ChanceFoodItemPayload.CODEC);
-
-        // Client --> Server
-        PayloadTypeRegistry.playC2S().register(BottleMessageWritePayload.ID, BottleMessageWritePayload.CODEC);
     }
 
     private void regC2SPackets()
     {
-        ServerPlayNetworking.registerGlobalReceiver(BottleMessageWritePayload.ID, ((payload, context) ->
-                FRNetworking.ToServer.bottleMessageWrite(payload, context.player()))
-        );
+
     }
 }

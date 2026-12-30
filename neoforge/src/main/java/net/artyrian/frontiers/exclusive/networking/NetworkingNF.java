@@ -4,7 +4,6 @@ import net.artyrian.frontiers.definition.networking.payload.*;
 import net.artyrian.frontiers.reg.misc.FRNetworking;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.LocalPlayer;
-import net.minecraft.server.level.ServerPlayer;
 import net.neoforged.neoforge.network.registration.PayloadRegistrar;
 
 public class NetworkingNF
@@ -13,16 +12,7 @@ public class NetworkingNF
     {
         public static void register(PayloadRegistrar reg)
         {
-            // Bottle Message write
-            reg.playToServer(
-                    BottleMessageWritePayload.ID,
-                    BottleMessageWritePayload.CODEC,
-                    (payload, ctx) -> {
-                        ctx.enqueueWork(() -> {
-                            FRNetworking.ToServer.bottleMessageWrite(payload, (ServerPlayer) ctx.player());
-                        });
-                    }
-            );
+
         }
     }
 

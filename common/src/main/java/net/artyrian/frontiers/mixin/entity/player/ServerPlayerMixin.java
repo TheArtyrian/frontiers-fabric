@@ -8,7 +8,6 @@ import net.artyrian.frontiers.mixin_intf.PlayerIntf;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.world.InteractionHand;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.monster.Creeper;
@@ -54,12 +53,6 @@ public abstract class ServerPlayerMixin extends PlayerMixin
     public void frontiers_1_21x$setManaPts(int pts)
     {
         PlayerPersistentNBT.Mana.setMana((ServerPlayer)(Object)this, pts);
-    }
-
-    @Override
-    public void frontiers$openBottleScreen(ItemStack stack, InteractionHand hand)
-    {
-
     }
 
     // PLAYERDATA RESTORATION ////////////////////////////////////////////////////////////////////
